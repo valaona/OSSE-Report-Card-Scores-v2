@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EFDC — DC School Performance Analysis</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+.hub-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.hub-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;display:block;transition:border-color .12s,box-shadow .12s,transform .12s}
+.hub-card:hover{border-color:var(--border-strong);box-shadow:0 4px 14px rgba(0,0,0,.08);transform:translateY(-1px)}
+.hub-icon{font-size:22px;margin-bottom:10px;display:block}
+.hub-title{font-size:15px;font-weight:600;color:var(--text-primary);margin-bottom:6px}
+.hub-desc{font-size:12px;color:var(--text-secondary);line-height:1.5}
+.hub-new{display:inline-block;font-size:9px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--green);background:var(--green-light);padding:2px 7px;border-radius:20px;margin-left:8px;vertical-align:middle}
+.hub-section-label{font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.07em;color:var(--text-tertiary);margin:24px 0 10px}
+.hub-section-label:first-child{margin-top:0}
+</style>
+</head><body>
+<nav class="site-nav">
+  <span class="nav-brand">EFDC · SY2024–25</span>
+  <div class="nav-links">
+    <a class="nav-link active" href="index.html">Home</a>
+    <a class="nav-link" href="schools.html">All Schools</a>
+    <a class="nav-link" href="assessment.html">Assessment</a>
+    <a class="nav-link" href="equity.html">Equity &amp; Outperformance</a>
+    <a class="nav-link" href="school.html">School Profile</a>
+    <a class="nav-link" href="attendance.html">Attendance</a>
+    <a class="nav-link" href="advanced.html">Adv. Coursework &amp; SAT</a>
+    <a class="nav-link" href="graduation.html">Graduation</a>
+    <a class="nav-link" href="class.html">CLASS</a>
+    <a class="nav-link" href="discipline.html">Discipline</a>
+  </div>
+</nav>
+<div class="page-header">
+  <div class="header-eyebrow">Education Forward DC · Internal Analysis</div>
+  <div class="header-title">DC School Performance Analysis</div>
+  <div class="header-sub">SY2024-25 OSSE Report Card data, now with year-over-year trend vs SY2023-24 — momentum filters, weakness clusters, and gap-closing signal built in across every view</div>
+  <div class="header-stats">
+    <div class="hstat"><span class="hstat-num">200</span><span class="hstat-lbl">Schools tracked</span></div>
+    <div class="hstat"><span class="hstat-num">2</span><span class="hstat-lbl">Years of trend data</span></div>
+    <div class="hstat"><span class="hstat-num">44.8%</span><span class="hstat-lbl">DC at-risk avg</span></div>
+  </div>
+</div>
+<div class="main">
+  <div class="context-bar"><strong>What's new in this version:</strong> every page now shows SY2023-24 vs SY2024-25 trend — chips on School Profile, a momentum filter on All Schools, and a narrowing/widening gap lens on Equity. See the <a href="schools.html" style="color:var(--accent)">All Schools</a> weakness view for a note on which numbers are exact vs. reconstructed.</div>
+
+  <div class="hub-section-label">Explore all schools</div>
+  <div class="hub-grid">
+    <a class="hub-card" href="schools.html">
+      <span class="hub-icon">🏫</span>
+      <div class="hub-title">All Schools<span class="hub-new">Updated</span></div>
+      <div class="hub-desc">Full dashboard of all 200 DC schools. Filter by score tier, weakness area, framework, type, ward, momentum, and at-risk enrollment.</div>
+    </a>
+    <a class="hub-card" href="school.html">
+      <span class="hub-icon">🔍</span>
+      <div class="hub-title">School Profile<span class="hub-new">Updated</span></div>
+      <div class="hub-desc">Search any school and see everything in one place — all metrics, subgroups, and equity data with both years side by side.</div>
+    </a>
+    <a class="hub-card" href="equity.html">
+      <span class="hub-icon">⚖️</span>
+      <div class="hub-title">Equity &amp; Outperformance<span class="hub-new">Updated</span></div>
+      <div class="hub-desc">Three lenses: overall outperformance vs city, subgroup outperformance, and internal ED equity gap — now with a narrowing/widening trend sort.</div>
+    </a>
+    <a class="hub-card" href="assessment.html">
+      <span class="hub-icon">📝</span>
+      <div class="hub-title">Assessment</div>
+      <div class="hub-desc">Search any school and compare student groups against city and framework averages, using both CAPE and OSSE growth metrics.</div>
+    </a>
+  </div>
+
+  <div class="hub-section-label">Metric deep-dives</div>
+  <div class="hub-grid">
+    <a class="hub-card" href="attendance.html">
+      <span class="hub-icon">📅</span>
+      <div class="hub-title">Attendance<span class="hub-new">Updated</span></div>
+      <div class="hub-desc">Chronic absenteeism and attendance growth vs the state average, with year-over-year trend on every bar.</div>
+    </a>
+    <a class="hub-card" href="advanced.html">
+      <span class="hub-icon">🎓</span>
+      <div class="hub-title">Adv. Coursework &amp; SAT<span class="hub-new">Updated</span></div>
+      <div class="hub-desc">AP/IB participation and performance alongside SAT college readiness for high school framework schools.</div>
+    </a>
+    <a class="hub-card" href="graduation.html">
+      <span class="hub-icon">🏆</span>
+      <div class="hub-title">Graduation<span class="hub-new">Updated</span></div>
+      <div class="hub-desc">Four-year and five-year graduation rates for high school framework schools vs DC state averages.</div>
+    </a>
+    <a class="hub-card" href="class.html">
+      <span class="hub-icon">🧸</span>
+      <div class="hub-title">CLASS<span class="hub-new">Updated</span></div>
+      <div class="hub-desc">Pre-K classroom quality across Emotional Support, Classroom Organization, and Instructional Support domains.</div>
+    </a>
+    <a class="hub-card" href="discipline.html">
+      <span class="hub-icon">🛡️</span>
+      <div class="hub-title">Discipline<span class="hub-new">Updated</span></div>
+      <div class="hub-desc">Suspension, expulsion, harassment, violence, and arrest rates — school climate context alongside the accountability score.</div>
+    </a>
+  </div>
+
+  <div class="footer">Source: OSSE DC School Report Card SY2024–25 &amp; SY2023-24 · FY2025 Enrollment Audit Data · DC CAPE · Education Forward DC internal analysis</div>
+</div>
+</body></html>
